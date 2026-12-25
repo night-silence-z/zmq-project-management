@@ -2,7 +2,7 @@
 name: zmq-project-management
 description: 管理长期项目的需求、成果、基线与交付。用于跨对话接续、反复混淆规则或遗忘决定时判断是否提醒换对话，以及按子项目选择 Git 范围、盘点空间、精简版本、复核效果和恢复备份。独立小任务不额外建档。
 metadata:
-  version: "2.3.0-rc.4"
+  version: "2.3.0"
 ---
 
 # 自适应项目管理
