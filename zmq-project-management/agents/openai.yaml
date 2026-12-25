@@ -1,4 +1,4 @@
 interface:
   display_name: "自适应项目管理"
-  short_description: "主动澄清项目目标，持续沉淀需求，按影响管理多成果与验证"
-  default_prompt: "Use $zmq-project-management to clarify goals and preserve current requirements, decisions, and handoffs with the lightest sufficient workflow."
+  short_description: "澄清目标、维护需求与成果，支持换对话接续、版本精简和恢复"
+  default_prompt: "使用 $zmq-project-management 接手当前项目，核对有效需求、工作稿和已有决定，按我指定的范围继续。"

@@ -53,7 +53,7 @@
    取消的订单不再计入成交额。请更新当前需求，并告诉我怎么试这条规则。
    ```
 
-也可以克隆仓库，再取出同名技能目录；`evals/`、`tests/` 和 CI 配置不是安装所需。
+默认分支 `master` 当前是 [v2.3.0-rc.4 试用版](CHANGELOG.md)，新增换对话接续、空间盘点和版本恢复。要试用，克隆仓库后只需安装 `zmq-project-management/` 目录。稳定版请用上方的 v2.2.0 下载链接。
 
 ```bash
 git clone https://github.com/night-silence-z/zmq-project-management.git
